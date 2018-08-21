@@ -29,13 +29,14 @@ CREATE TABLE `sitemap` (
 
 &emsp;&emsp; 4.2 Setup as the image below and then click Save
 
-[[https://github.com/hejiheji001/web-scraper-chrome-extension/blob/master/docs/wiki/MySQL%20Support.png|alt=Setting MySQL Data Base]]
+[[https://github.com/hejiheji001/web-scraper-chrome-extension/blob/master/docs/wiki/MySQL%20Support.png|alt=Setting MySQL Database]]
 
 &emsp;&emsp; 4.3 Refresh the page and make sure the setting is updated
 
+5. Now your Sitemaps/data scraped will be stored into your MySQL database
 
 
-* If you need to transform the data structure, you may need to use [Data Filter] and [Custom Columns] together
+*If you need to transform the data structure, you may need to use [Data Filter] and [Custom Columns] together
 
 [this ArrestDB]: https://github.com/hejiheji001/ArrestDB
 
