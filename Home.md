@@ -20,7 +20,7 @@ This chrome extension is forked from [martinsbaiodis's Web Scraper], I have adde
 
 [CLI Support]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/CLI-Support
 
-[Anti Lazy-Loading] :https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Anti-Lazy-Loading
+[Anti Lazy-Loading]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Anti-Lazy-Loading
 
 [Data Filter]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Data-Filter
 
