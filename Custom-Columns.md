@@ -1,1 +1,12 @@
 # Custom Columns
+#### This feature only works when you defined a [Data Filter] and renamed the `data` object.
+
+## Usage:
+Input an array of column names in the final [Wrapping Selector] and save.
+
+## Use Case:
+Please refer to [Data Filter] for more details
+
+[Data Filter]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Data-Filter
+
+[Wrapping Selector]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Wrapping-Selector
