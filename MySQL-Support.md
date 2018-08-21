@@ -36,7 +36,7 @@ CREATE TABLE `sitemap` (
 ## Usage:
 When you have everything being setted up. All your data will be stored into MySQL database, no further operation needed.
 
-## Usecases:
+## Use cases:
 If you are a MySQL user or your company use MySQL only. There are many reasons for you not to store your data into CouchDB or local storage of Chrome like:
 
 1. Permission control for a new database
