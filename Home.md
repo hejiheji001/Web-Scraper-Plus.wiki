@@ -15,12 +15,18 @@ This chrome extension is forked from [martinsbaiodis's Web Scraper], I have adde
 6. Override the columns in display & persistence: [Custom Columns]
 
 [martinsbaiodis's Web Scraper]: https://github.com/martinsbalodis/web-scraper-chrome-extension
+
 [MySQL Support]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/MySQL-Support
+
 [CLI Support]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/CLI-Support
+
 [Anti Lazy-Loading] :https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Anti-Lazy-Loading
+
 [Data Filter]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Data-Filter
 
+[Distinct]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Distinct
 
+[Custom Columns]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Custom-Columns
 
 
 
