@@ -9,3 +9,12 @@ This feature is set to `true` by default.
 If you want to disable this feature to save the scraping time, please input anything except `true` in the Scrape page as the picture below.
 
 [[https://raw.githubusercontent.com/hejiheji001/web-scraper-chrome-extension/master/docs/wiki/Anti%20LazyLoading.png|alt=Anti Lazy-Loading]]
+
+## Useage:
+Make sure the value is set to `true` and then click Scrape
+
+## Use case:
+This feature is very useful in dealing with pages with lazy loading or so called [Infinite Scroll] like https://plus.google.com/ 
+
+
+[Infinite Scroll]: https://infinite-scroll.com/demo/full-page/
