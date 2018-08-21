@@ -11,7 +11,7 @@ If you want to disable this feature to save the scraping time, please input anyt
 ## Useage:
 Make sure the value is set to `true` and then start scraping
 
-## Use case:
+## Use cases:
 This feature is very useful in dealing with pages with lazy loading or so called [Infinite Scroll] like https://plus.google.com/ 
 
 
