@@ -1,1 +1,28 @@
 Welcome to the web-scraper-chrome-extension wiki!
+
+This chrome extension is forked from [martinsbaiodis's Web Scraper], I have added some new features and made it a better tool for extract data from web pages. Please check the following use cases for your reference:
+
+1. Support MySQL(v5.7+) database: [MySQL Support]
+
+2. Start scraping from CMD/Terminal: [CLI Support]
+
+3. Anti Lazy-Loading: [Anti Lazy-Loading]
+
+4. JS Data Filter for data pre process: [Data Filter]
+
+5. Remove duplicate insertion: [Distinct]
+
+6. Override the columns in display & persistence: [Custom Columns]
+
+[martinsbaiodis's Web Scraper]: https://github.com/martinsbalodis/web-scraper-chrome-extension
+[MySQL Support]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/MySQL-Support
+[CLI Support]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/CLI-Support
+[Anti Lazy-Loading] :https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Anti-Lazy-Loading
+[Data Filter]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Data-Filter
+
+
+
+
+
+
+
