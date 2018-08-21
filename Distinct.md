@@ -16,10 +16,10 @@ There are some situations which cause data duplication:
 
 1. The crash of Chrome. 
 
-&emsp;&emsp;&emsp;I think this is the main reason. You can't figure out which URLs are not scrapped. 
+&emsp;&emsp;I think this is the main reason. You can't figure out which URLs are not scrapped. 
 
-&emsp;&emsp;&emsp;The only way is restart the `Sitemap` which stopped. Data will be captured again when you restart a `Sitemap`.
+&emsp;&emsp;The only way is restart the `Sitemap` which stopped. Data will be captured again when you restart a `Sitemap`.
 
 2. The mistake in selectors or pages. 
 
-&emsp;&emsp;&emsp;Sometimes scraper will get duplicate data because there are errors in your `Selector` or just in the page you are scraping
+&emsp;&emsp;Sometimes scraper will get duplicate data because there are errors in your `Selector` or just in the page you are scraping
