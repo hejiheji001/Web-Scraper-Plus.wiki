@@ -1,5 +1,4 @@
-# Custom Columns
-#### This feature only works when you defined a [Data Filter] and renamed the `data` object.
+#### This feature only works when you defined a [Data Filter] and renamed the `column attribute` in `data` object.
 
 ## Usage:
 Input an array of column names in the final [Wrapping Selector] and save.
