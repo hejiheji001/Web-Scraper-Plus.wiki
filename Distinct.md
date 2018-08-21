@@ -12,13 +12,13 @@ If you want to disable this feature to save the scraping time, please input anyt
 Make sure the value is set to true and then start scraping
 
 ## Use cases:
-There are some situations which cause data duplication:
+There are some situations which data duplication will happen:
 
 1. The crash of Chrome. 
 
-&emsp;&emsp;I think this is the main reason. You can't figure out which URLs are not scrapped. 
+&emsp;&emsp;You can't figure out which URLs are not scrapped and the only way is restart the `Sitemap` which stopped. 
 
-&emsp;&emsp;The only way is restart the `Sitemap` which stopped. Data will be captured again when you restart a `Sitemap`.
+&emsp;&emsp;Data will be captured again when you restart a `Sitemap`.
 
 2. The mistake in selectors or pages. 
 
