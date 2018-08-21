@@ -32,6 +32,17 @@ Enable the [Distinct] or not. Default value is `true`.
 chrome.exe "chrome-extension://fedhdngpddfjodmnfopokanlgnapnmeb/devtools/devtools_scraper_panel.html?run=test3&anti=false"
 ```
 
+## Usecases:
+This feature is very useful if you want to controll the scraping by program.
+
+For example, you can create some sitemaps by program and store it into MySQL just like you store anything else. 
+
+Indicate the parameters and construct a URL.
+
+Call the `chrome` application and open the URL you just created.
+
+
+
 [Anti Lazy-Loading]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Anti-Lazy-Loading
 
 [Distinct]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Distinct
