@@ -1,5 +1,3 @@
-# CLI Support
-
 Sometimes we need to start our scraping work automatically or periodically.
 
 You can setup a `bat` or `sh` file containing the following command and setup a task scheduler or even start your scraping work programmatically.
