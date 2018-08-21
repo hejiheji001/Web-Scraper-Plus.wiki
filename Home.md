@@ -1,6 +1,10 @@
 Welcome to the web-scraper-chrome-extension wiki!
 
-This chrome extension is forked from [martinsbaiodis's Web Scraper], I have added some new features and made it a better tool for extract data from web pages. Please check the following use cases for your reference:
+This chrome extension is forked from [martinsbaiodis's Web Scraper], I have added some new features and made it a better tool for extract data from web pages. 
+
+Please send issues, requests and star it if you like my work. 😀
+
+Please check the following use cases for your reference:
 
 1. Support MySQL(v5.7+) database: [MySQL Support]
 
