@@ -7,7 +7,7 @@ Input an array of column names in the final [Wrapping Selector] and save.
 [[https://github.com/hejiheji001/web-scraper-chrome-extension/blob/master/docs/wiki/CustomColumns1.png|alt=Setting]]
 
 #### Result:
-[[https://github.com/hejiheji001/web-scraper-chrome-extension/blob/master/docs/wiki/CustomColumns12.png|alt=Result]]
+[[https://github.com/hejiheji001/web-scraper-chrome-extension/blob/master/docs/wiki/CustomColumns2.png|alt=Result]]
 
 ## Use cases:
 Please refer to [Data Filter] for more details
