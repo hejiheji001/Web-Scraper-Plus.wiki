@@ -29,7 +29,7 @@ Enable the [Anti Lazy-Loading] or not. Default value is `true`.
 ### distinct: 
 Enable the [Distinct] or not. Default value is `true`.
 
-## Usecases:
+## Use cases:
 This feature is very useful if you want to controll the scraping by program.
 
 For example, you can create some sitemaps by program and store it into MySQL just like you store anything else. 
