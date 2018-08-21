@@ -10,6 +10,11 @@ You can setup a `bat` or `sh` file containing the following command and setup a 
 chrome "chrome-extension://[ExtensionID]/devtools/devtools_scraper_panel.html?run=[sitemapid]&[anti=true|false]&[distinct=true|false]"
 ```
 
+### Example:
+```
+chrome.exe "chrome-extension://fedhdngpddfjodmnfopokanlgnapnmeb/devtools/devtools_scraper_panel.html?run=test3&anti=false"
+```
+
 ## Parameters:
 
 ### ExtensionID: 
@@ -25,12 +30,6 @@ Enable the [Anti Lazy-Loading] or not. Default value is `true`.
 
 ### distinct: 
 Enable the [Distinct] or not. Default value is `true`.
-
-## Example:
-
-```
-chrome.exe "chrome-extension://fedhdngpddfjodmnfopokanlgnapnmeb/devtools/devtools_scraper_panel.html?run=test3&anti=false"
-```
 
 ## Usecases:
 This feature is very useful if you want to controll the scraping by program.
