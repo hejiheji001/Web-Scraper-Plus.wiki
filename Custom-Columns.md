@@ -3,7 +3,7 @@
 ## Usage:
 Input an array of column names in the final [Wrapping Selector] and save.
 
-## Use Case:
+## Use cases:
 Please refer to [Data Filter] for more details
 
 [Data Filter]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Data-Filter
