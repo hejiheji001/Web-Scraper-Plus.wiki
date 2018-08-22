@@ -1,4 +1,4 @@
-The `Selectors` of a `Sitemap` is a tree-like structure. A basic selector is a node which DO NOT contain any childs
+The `Selectors` of a `Sitemap` is a tree-like structure. A `Basic Selector` is a node which DO NOT contain any childs
 
 An example of `Selectors`
 [[https://github.com/hejiheji001/web-scraper-chrome-extension/blob/master/docs/wiki/Selector.png|alt=Selector]]`
