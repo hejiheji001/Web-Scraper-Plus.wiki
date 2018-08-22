@@ -3,7 +3,7 @@ The `Selectors` of a `Sitemap` is a tree-like structure. A `Leaf Selector` in `T
 An example of `Selectors`
 [[https://github.com/hejiheji001/web-scraper-chrome-extension/blob/master/docs/wiki/Selector.png|alt=Selector]]`
 
-`Selector` like "keyword_4_p3_city_name", "keyword_4_p3_city_data" and "keyword_4_prefix" are `Basic Selectors`.
+`Selector` like "keyword_4_p3_city_name", "keyword_4_p3_city_data" and "keyword_4_prefix" are `Leaf Selectors`.
 
 ## Use cases:
 The data captured by a `Basic Selector` is completely depend on the selector itself and will never combine with data its siblings.
