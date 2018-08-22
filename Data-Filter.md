@@ -23,6 +23,7 @@ So there are 3 things need to take care:
 1. You want to capture some numbers in a list, you can use something like `RegExp` to extract them.
 2. You want to match a list of items with an array, you can do some iteration.
 3. You want to transform the way of display for your final data, you can add some code in a [Wrapping Selector] and define a [Custom Columns]
+
 ...
 
 
