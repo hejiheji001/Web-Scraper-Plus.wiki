@@ -12,7 +12,7 @@ Please check the following use cases for your reference:
 
 3. Anti Lazy-Loading: [Anti Lazy-Loading]
 
-4. JS Data Filter for data pre process: [Data Filter]
+4. JS Data Filter for data process and more: [Data Filter]
 
 5. Remove duplicate insertion: [Distinct]
 
