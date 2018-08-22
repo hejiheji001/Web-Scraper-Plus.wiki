@@ -18,6 +18,8 @@ Please check the following use cases for your reference:
 
 6. Override the columns in display & persistence: [Custom Columns]
 
+7. Create & scrape a sitemap in a easier way: [Easy Scrape]
+
 [martinsbaiodis's Web Scraper]: https://github.com/martinsbalodis/web-scraper-chrome-extension
 
 [MySQL Support]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/MySQL-Support
@@ -32,7 +34,7 @@ Please check the following use cases for your reference:
 
 [Custom Columns]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Custom-Columns
 
-
+[Easy Scrape]: https://github.com/hejiheji001/web-scraper-chrome-extension/wiki/Easy-Scrape
 
 
 
