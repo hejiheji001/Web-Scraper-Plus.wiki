@@ -6,7 +6,7 @@ An example of `Selectors`
 `Selector` like "keyword_4_p3_city_name", "keyword_4_p3_city_data" and "keyword_4_prefix" are `Basic Selectors`.
 
 ## Use cases:
-The data captured by a `Basic Selector` is completely depend on the selector itself and will never combine with data from other selectors.
+The data captured by a `Basic Selector` is completely depend on the selector itself and will never combine with data its siblings.
 
 In this way, by setting a [Data Filter] on a `Basic Selector` you are able to process the "clean data" without confusion. 
 
